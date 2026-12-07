@@ -38,6 +38,7 @@ VENUE_ALIASES = {
     "674fm (Konzertraum)": "674fm",
     "Park-Cafe im Rheinpark": "Parkcafe",
     "Bollwerk": "Bollwerk Cologne",
+    "Stadtgarten": "Stadtgarten Konzertsaal / Cafe",
 }
 # Concerts and other non-club listings the calendar leaves out.
 EXCLUDED_VENUES = {"Philharmonie"}

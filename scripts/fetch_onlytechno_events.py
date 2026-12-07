@@ -63,12 +63,15 @@ VENUE_ALIASES = {
 # Venues sharing one site: an event listed under either counts as the same place.
 VENUE_GROUPS = [{"Essigfabrik", "Elektroküche"}]
 # Ticket links known to be wrong in the source.
-WRONG_URLS = {"https://ticketkings.de/event/m-d-m-a-xxx-proton-xxx-stuttgart/"}
+WRONG_URLS = {
+    "https://ticketkings.de/event/m-d-m-a-xxx-proton-xxx-stuttgart/",
+    "https://www.hardsmile.de/event/2/hardsmile-episode-2",
+}
 
 LINEUP_PREFIX = re.compile(
-    r"^(mainfloor|second floor|third floor|essigfabrik|elektroküche)\s*:\s*", re.I
+    r"^(mainfloor|second floor|third floor|café|essigfabrik|elektroküche)\s*:\s*", re.I
 )
-LINEUP_SKIP = {"tba", "newcomer", "newcomer floor"}
+LINEUP_SKIP = {"tba", "newcomer", "newcomer floor", "open slot"}
 # RA's disambiguation suffix on artist names, as in "Speedo (2)".
 RA_NUMBER = re.compile(r"\s*\(\d+\)")
 
