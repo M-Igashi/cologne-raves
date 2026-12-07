@@ -14,7 +14,8 @@
       "Luca Hemmers b2b Spite",
       "Business Normale b2b Wehlerisch"
     ],
-    "url": "https://kluengel-klubnacht.ticket.io/2UXmTTx6"
+    "url": "https://kluengel-klubnacht.ticket.io/2UXmTTx6",
+    "id": "6161e513"
   },
   {
     "title": "Black Sector",
@@ -29,7 +30,8 @@
       "Zwngmnn",
       "DJ Xoxo"
     ],
-    "url": "https://radioactive-raves.stgdts.com/events/radioactive-black-sector-w-manji-orbit141-elektrokuche-20261219-PJPri"
+    "url": "https://radioactive-raves.stgdts.com/events/radioactive-black-sector-w-manji-orbit141-elektrokuche-20261219-PJPri",
+    "id": "b160453f"
   },
   {
     "title": "Technoblock – 10 Years Anniversary (Christmas Special)",
@@ -44,7 +46,8 @@
       "The Rafnix",
       "Juliø b2b Thay"
     ],
-    "url": "https://technoblock.ticket.io/RftGVZB1/?="
+    "url": "https://technoblock.ticket.io/RftGVZB1/?=",
+    "id": "faf30e3b"
   },
   {
     "title": "Ehrenklub X-Mas in Odonien",
@@ -62,7 +65,8 @@
       "Mosmoz",
       "Sittenlos"
     ],
-    "url": "https://www.ehrenklub.com/odonien-xmas"
+    "url": "https://www.ehrenklub.com/odonien-xmas",
+    "id": "b3623535"
   },
   {
     "title": "Mattermind Cologne",
@@ -80,14 +84,16 @@
       "Red Hood Squad",
       "Tatti"
     ],
-    "url": "https://www.mattermindevents.de"
+    "url": "https://www.mattermindevents.de",
+    "id": "55acaa84"
   },
   {
     "title": "Hard Smile Episode 3",
     "venue": "Garagen",
     "date": "2027-01-16",
     "startTime": "23:00",
-    "artists": []
+    "artists": [],
+    "id": "787936b0"
   },
   {
     "title": "MDMA",
@@ -105,7 +111,8 @@
       "RATSEL",
       "VYKA"
     ],
-    "url": "https://ticketkings.de/ecm-organizer/m-d-m-a-musik-die-mich-antreibt"
+    "url": "https://ticketkings.de/ecm-organizer/m-d-m-a-musik-die-mich-antreibt",
+    "id": "a121442e"
   },
   {
     "title": "Keinesorgen Reloads Artheater",
@@ -127,7 +134,8 @@
       "DJ Mäsisch",
       "Defct"
     ],
-    "url": "https://keinesorgen.ticket.io/6AK1xXeT/"
+    "url": "https://keinesorgen.ticket.io/6AK1xXeT/",
+    "id": "04d457c3"
   },
   {
     "title": "Chrissyjeey All Night Long",
@@ -137,6 +145,7 @@
     "artists": [
       "Chrissyjeey (All Night Long)"
     ],
-    "url": "https://schrotty.ticket.io/RJ7Uw4OY/"
+    "url": "https://schrotty.ticket.io/RJ7Uw4OY/",
+    "id": "de5e21fa"
   }
 ]

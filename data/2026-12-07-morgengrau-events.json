@@ -5,7 +5,8 @@
     "date": "2026-12-10",
     "startTime": "20:00",
     "artists": [],
-    "url": "https://www.morgengrau.net/party/aquarium/79633"
+    "url": "https://www.morgengrau.net/party/aquarium/79633",
+    "id": "0e651eb3"
   },
   {
     "title": "YAYAcc: ONE LAST DISTRACTION",
@@ -13,7 +14,8 @@
     "date": "2026-12-11",
     "startTime": "23:30",
     "artists": [],
-    "url": "https://www.morgengrau.net/party/yayacc-one-last-distraction/79622"
+    "url": "https://www.morgengrau.net/party/yayacc-one-last-distraction/79622",
+    "id": "dc5aa713"
   },
   {
     "title": "[RED CAT LOUNGE] THE BASS AFTERHOUR SPECIAL: MICHELLES GEBURTSTAGS SAUSE! \\w Dalobte, s.m.k, Backes",
@@ -21,7 +23,8 @@
     "date": "2026-12-12",
     "startTime": "06:00",
     "artists": [],
-    "url": "https://www.morgengrau.net/party/red-cat-lounge-the-bass-afterhour-special-michelles-geburtstags-sause-w-dalobte-smk-backes/79643"
+    "url": "https://www.morgengrau.net/party/red-cat-lounge-the-bass-afterhour-special-michelles-geburtstags-sause-w-dalobte-smk-backes/79643",
+    "id": "52878200"
   },
   {
     "title": "K.Ø.R.E. x Schrotty x art of urban life w/ elMefti, IAN CRANK, AMBAM uvm",
@@ -33,7 +36,8 @@
       "IAN CRANK",
       "AMBAM"
     ],
-    "url": "https://kore.ticket.io/9sD7mhKh"
+    "url": "https://kore.ticket.io/9sD7mhKh",
+    "id": "a7c8cd20"
   },
   {
     "title": "Beat Down Babylon celebrates 30 Years of KingStone Sound",
@@ -41,7 +45,8 @@
     "date": "2026-12-12",
     "startTime": "21:00",
     "artists": [],
-    "url": "https://kingstone.ticket.io/L4DeVNEs/"
+    "url": "https://kingstone.ticket.io/L4DeVNEs/",
+    "id": "cfe7e333"
   },
   {
     "title": "WINTERZAUBER 1.0",
@@ -49,7 +54,8 @@
     "date": "2026-12-12",
     "startTime": "16:00",
     "artists": [],
-    "url": "https://chat.whatsapp.com/CVLwi9xqa0eKuJfZOiXf7z?s=cl&p=i&mlu=4&ilr=4&iam=2"
+    "url": "https://chat.whatsapp.com/CVLwi9xqa0eKuJfZOiXf7z?s=cl&p=i&mlu=4&ilr=4&iam=2",
+    "id": "c0ad29ad"
   },
   {
     "title": "TECHNOLiEBE #XMADNESS",
@@ -57,7 +63,8 @@
     "date": "2026-12-16",
     "startTime": "20:00",
     "artists": [],
-    "url": "https://rausgegangen.de/events/technoliebe-xmas-0/"
+    "url": "https://rausgegangen.de/events/technoliebe-xmas-0/",
+    "id": "4ef24ff4"
   },
   {
     "title": "JAKI presents: Public Amusement",
@@ -65,7 +72,8 @@
     "date": "2026-12-18",
     "startTime": "23:30",
     "artists": [],
-    "url": "https://www.morgengrau.net/party/jaki-presents-public-amusement/79620"
+    "url": "https://www.morgengrau.net/party/jaki-presents-public-amusement/79620",
+    "id": "5586cb9d"
   },
   {
     "title": "korsi feiert YALDA (Wintersonnenwende)",
@@ -73,7 +81,8 @@
     "date": "2026-12-19",
     "startTime": "23:30",
     "artists": [],
-    "url": "https://www.morgengrau.net/party/korsi-feiert-yalda-wintersonnenwende/79619"
+    "url": "https://www.morgengrau.net/party/korsi-feiert-yalda-wintersonnenwende/79619",
+    "id": "d213387c"
   },
   {
     "title": "Township Rebellion invites Hidden Empire, EIK, schana, AC2B, TerryX",
@@ -81,7 +90,8 @@
     "date": "2026-12-19",
     "startTime": "23:00",
     "artists": [],
-    "url": "https://rausgegangen.de/events/township-rebellion-invites-hidden-empire-eik-schana-ac2b-ter-0/"
+    "url": "https://rausgegangen.de/events/township-rebellion-invites-hidden-empire-eik-schana-ac2b-ter-0/",
+    "id": "f0ee2a26"
   },
   {
     "title": "Space Invadrz Division meets BUZZ GOREE from DETROIT ( Mixworks/ Underground Resistance)",
@@ -89,7 +99,8 @@
     "date": "2026-12-19",
     "startTime": "22:00",
     "artists": [],
-    "url": "https://www.morgengrau.net/party/space-invadrz-division-meets-buzz-goree-from-detroit-mixworks-underground-resistance/79632"
+    "url": "https://www.morgengrau.net/party/space-invadrz-division-meets-buzz-goree-from-detroit-mixworks-underground-resistance/79632",
+    "id": "12d05ba5"
   },
   {
     "title": "Christmas Groove by Cologne Sessions & Alaaf and Kickin’",
@@ -97,7 +108,8 @@
     "date": "2026-12-25",
     "startTime": "22:00",
     "artists": [],
-    "url": "https://www.morgengrau.net/party/christmas-groove-by-cologne-sessions-alaaf-and-kickin/79618"
+    "url": "https://www.morgengrau.net/party/christmas-groove-by-cologne-sessions-alaaf-and-kickin/79618",
+    "id": "5b95ee09"
   },
   {
     "title": "Klubnacht w/ DJ Brause & Summe Total, Greta Perola & Medea, Sedaction & Lemsn",
@@ -109,7 +121,8 @@
       "Greta Perola & Medea",
       "Sedaction & Lemsn"
     ],
-    "url": "https://gewoelbe.ticket.io"
+    "url": "https://gewoelbe.ticket.io",
+    "id": "1a7296e2"
   },
   {
     "title": "CONNECTED NYE @ HELIOS37",
@@ -117,7 +130,8 @@
     "date": "2026-12-31",
     "startTime": "22:00",
     "artists": [],
-    "url": "https://connected-cologne.stgdts.com/events/connected-nye-helios37-helios-37-20261231-nDZbB"
+    "url": "https://connected-cologne.stgdts.com/events/connected-nye-helios37-helios-37-20261231-nDZbB",
+    "id": "34af52d4"
   },
   {
     "title": "New Year's Eve feat. Good Call & berg2berg",
@@ -125,7 +139,8 @@
     "date": "2026-12-31",
     "startTime": "23:59",
     "artists": [],
-    "url": "https://www.morgengrau.net/party/new-years-eve-feat-good-call-berg2berg/79617"
+    "url": "https://www.morgengrau.net/party/new-years-eve-feat-good-call-berg2berg/79617",
+    "id": "c222e186"
   },
   {
     "title": "NYE in Odonien - hosted by Odonien Records - supported by Klangheimlich",
@@ -133,7 +148,8 @@
     "date": "2026-12-31",
     "startTime": "23:00",
     "artists": [],
-    "url": "https://rausgegangen.de/events/silvester-in-odonien-hosted-by-odonien-records-supported-by--0/"
+    "url": "https://rausgegangen.de/events/silvester-in-odonien-hosted-by-odonien-records-supported-by--0/",
+    "id": "ff1cb94b"
   },
   {
     "title": "Systematic w/ Marc Romboy, Karotte",
@@ -144,7 +160,8 @@
       "Marc Romboy",
       "Karotte"
     ],
-    "url": "https://rausgegangen.de/events/systematic-w-marc-romboy-karotte-0/"
+    "url": "https://rausgegangen.de/events/systematic-w-marc-romboy-karotte-0/",
+    "id": "8751d905"
   },
   {
     "title": "IMMERNOCH! TANZEN * Der 3.Geburtstag",
@@ -152,7 +169,8 @@
     "date": "2027-01-09",
     "startTime": "16:30",
     "artists": [],
-    "url": "https://silberschwein-shop.ticket.io/AHLVmzMD/"
+    "url": "https://silberschwein-shop.ticket.io/AHLVmzMD/",
+    "id": "0c0da05d"
   },
   {
     "title": "Etage 147 w/ Clara Luise, Samuel Deep, Offergeld",
@@ -164,7 +182,8 @@
       "Samuel Deep",
       "Offergeld"
     ],
-    "url": "https://gewoelbe.ticket.io"
+    "url": "https://gewoelbe.ticket.io",
+    "id": "8485931f"
   },
   {
     "title": "JAKI presents: Anna & Ramón",
@@ -172,7 +191,8 @@
     "date": "2027-01-15",
     "startTime": "23:30",
     "artists": [],
-    "url": "https://www.stadtgarten.de/programm/jaki-presents-anna-ramn-12199"
+    "url": "https://www.stadtgarten.de/programm/jaki-presents-anna-ramn-12199",
+    "id": "5175d15e"
   },
   {
     "title": "TIEFENRAUSCH MIT GRÜN & MEER",
@@ -180,7 +200,8 @@
     "date": "2027-01-16",
     "startTime": "22:00",
     "artists": [],
-    "url": "https://rausgegangen.de/events/tiefenrausch-mit-grun-und-meer-im-club-z-0/"
+    "url": "https://rausgegangen.de/events/tiefenrausch-mit-grun-und-meer-im-club-z-0/",
+    "id": "cb99a7b3"
   },
   {
     "title": "WIR Schwestern w/ Eszter, Lucinee, Mareena, Redfocks",
@@ -193,7 +214,8 @@
       "Mareena",
       "Redfocks"
     ],
-    "url": "https://rausgegangen.de/events/wir-schwestern-w-eszter-lucinee-mareena-redfocks-0/"
+    "url": "https://rausgegangen.de/events/wir-schwestern-w-eszter-lucinee-mareena-redfocks-0/",
+    "id": "22c8e5b4"
   },
   {
     "title": "fi Wiedereröffnung 2027 mit einer Langen Nacht ab 20 Uhr!",
@@ -201,7 +223,8 @@
     "date": "2027-01-16",
     "startTime": "20:00",
     "artists": [],
-    "url": "https://rausgegangen.de/events/fi-x-lange-nacht-wir-sind-wieder-da-0/"
+    "url": "https://rausgegangen.de/events/fi-x-lange-nacht-wir-sind-wieder-da-0/",
+    "id": "8fb43a45"
   },
   {
     "title": "IPSO w/ Kölsch, Tim Engelhardt",
@@ -212,7 +235,8 @@
       "Kölsch",
       "Tim Engelhardt"
     ],
-    "url": "https://rausgegangen.de/events/ipso-w-kolsch-tim-engelhardt-1/"
+    "url": "https://rausgegangen.de/events/ipso-w-kolsch-tim-engelhardt-1/",
+    "id": "3f459afa"
   },
   {
     "title": "CLUB Y2K",
@@ -220,7 +244,8 @@
     "date": "2027-01-23",
     "startTime": "23:00",
     "artists": [],
-    "url": "https://www.morgengrau.net/party/club-y2k/79604"
+    "url": "https://www.morgengrau.net/party/club-y2k/79604",
+    "id": "9e9b24af"
   },
   {
     "title": "PLAY! presents ROVA (UKF) im Helios37",
@@ -228,7 +253,8 @@
     "date": "2027-01-23",
     "startTime": "23:00",
     "artists": [],
-    "url": "https://playmusic.ticket.io/dAoLAcRB/"
+    "url": "https://playmusic.ticket.io/dAoLAcRB/",
+    "id": "2afb147b"
   },
   {
     "title": "Pathfinder & Hanzom pres. Carnival Cologne ft. ED RUSH",
@@ -236,7 +262,8 @@
     "date": "2027-02-06",
     "startTime": "22:00",
     "artists": [],
-    "url": "https://t1p.de/imgzh"
+    "url": "https://t1p.de/imgzh",
+    "id": "5551f368"
   },
   {
     "title": "Rosenmontag IRL Promo Tour w/ Annemalie, Greta Perola, Maruhni, MCR-T",
@@ -249,6 +276,7 @@
       "Maruhni",
       "MCR-T"
     ],
-    "url": "https://t.rausgegangen.de/tickets/shop/page-for-team-gewolbe"
+    "url": "https://t.rausgegangen.de/tickets/shop/page-for-team-gewolbe",
+    "id": "93be1d26"
   }
 ]
