@@ -14,5 +14,61 @@
     ],
     "url": "https://rausgegangen.de/events/arbol-1/",
     "id": "d10495fc"
+  },
+  {
+    "title": "Zugvögel Winternest",
+    "venue": "Odonien",
+    "date": "2026-12-18",
+    "startTime": "23:00",
+    "artists": [
+      "hugohelten",
+      "theogramal (live)",
+      "nuemphe",
+      "lamara_musica",
+      "neobeo",
+      "tonda",
+      "soelaela",
+      "eoin",
+      "alleira",
+      "ppiittcchhyy",
+      "keineuebergaenge b2b nurfun",
+      "chai.kowski",
+      "DJ KVB",
+      "rubyriot1312"
+    ],
+    "url": "https://odonien.de/veranstaltungen/winternest"
+  },
+  {
+    "title": "Township Rebellion invites Hidden Empire, EIK, schana, AC2B, TerryX",
+    "venue": "Odonien",
+    "date": "2026-12-19",
+    "startTime": "23:00",
+    "artists": [
+      "Township Rebellion",
+      "Hidden Empire",
+      "AC2B",
+      "EIK",
+      "Schana",
+      "TerryX"
+    ],
+    "url": "https://rausgegangen.de/events/township-rebellion-invites-hidden-empire-eik-schana-ac2b-ter-0/",
+    "id": "f0ee2a26"
+  },
+  {
+    "title": "NYE in Odonien - hosted by Odonien Records - supported by Klangheimlich",
+    "venue": "Odonien",
+    "date": "2026-12-31",
+    "startTime": "23:00",
+    "artists": [
+      "Bach & Blüte",
+      "cyrus",
+      "Fabian Porter",
+      "Max & Moritz",
+      "SALTZ",
+      "STONK!",
+      "UllA"
+    ],
+    "url": "https://rausgegangen.de/events/silvester-in-odonien-hosted-by-odonien-records-supported-by--0/",
+    "id": "ff1cb94b"
   }
 ]
