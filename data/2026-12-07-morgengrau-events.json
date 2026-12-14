@@ -89,16 +89,25 @@
     "venue": "Odonien",
     "date": "2026-12-19",
     "startTime": "23:00",
-    "artists": [],
+    "artists": [
+      "Township Rebellion",
+      "Hidden Empire",
+      "AC2B",
+      "EIK",
+      "Schana",
+      "TerryX"
+    ],
     "url": "https://rausgegangen.de/events/township-rebellion-invites-hidden-empire-eik-schana-ac2b-ter-0/",
     "id": "f0ee2a26"
   },
   {
-    "title": "Space Invadrz Division meets BUZZ GOREE from DETROIT ( Mixworks/ Underground Resistance)",
+    "title": "Space Invadrz Division meets Buzz Goree (Mixworks / Underground Resistance)",
     "venue": "TBA",
     "date": "2026-12-19",
     "startTime": "22:00",
-    "artists": [],
+    "artists": [
+      "Buzz Goree"
+    ],
     "url": "https://www.morgengrau.net/party/space-invadrz-division-meets-buzz-goree-from-detroit-mixworks-underground-resistance/79632",
     "id": "12d05ba5"
   },
@@ -125,7 +134,7 @@
     "id": "1a7296e2"
   },
   {
-    "title": "CONNECTED NYE @ HELIOS37",
+    "title": "CONNECTED NYE",
     "venue": "Helios37",
     "date": "2026-12-31",
     "startTime": "22:00",
@@ -147,7 +156,15 @@
     "venue": "Odonien",
     "date": "2026-12-31",
     "startTime": "23:00",
-    "artists": [],
+    "artists": [
+      "Bach & Blüte",
+      "cyrus",
+      "Fabian Porter",
+      "Max & Moritz",
+      "SALTZ",
+      "STONK!",
+      "UllA"
+    ],
     "url": "https://rausgegangen.de/events/silvester-in-odonien-hosted-by-odonien-records-supported-by--0/",
     "id": "ff1cb94b"
   },
@@ -231,7 +248,7 @@
   },
   {
     "title": "CLUB Y2K",
-    "venue": "Garagen Club",
+    "venue": "Garagen",
     "date": "2027-01-23",
     "startTime": "23:00",
     "artists": [],
@@ -239,7 +256,7 @@
     "id": "9e9b24af"
   },
   {
-    "title": "PLAY! presents ROVA (UKF) im Helios37",
+    "title": "PLAY! presents ROVA (UKF)",
     "venue": "Helios37",
     "date": "2027-01-23",
     "startTime": "23:00",

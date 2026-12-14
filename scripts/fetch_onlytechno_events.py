@@ -59,6 +59,7 @@ VENUE_ALIASES = {
     "Elektroküche / Essigfabrik (Siegburger Str. 110)": "Elektroküche",
     "Carlswerk": "Carlswerk Victoria",
     "Bollwerk": "Bollwerk Cologne",
+    "Garagen Club": "Garagen",
 }
 # Venues sharing one site: an event listed under either counts as the same place.
 VENUE_GROUPS = [{"Essigfabrik", "Elektroküche"}]
