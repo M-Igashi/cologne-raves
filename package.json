@@ -5,7 +5,7 @@
     "@astrojs/react": "^5.0.7",
     "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "class-variance-authority": "^0.7.1",
     "date-fns": "^4.4.0",
     "date-fns-tz": "^3.2.0",
@@ -16,10 +16,10 @@
   },
   "devDependencies": {
     "@types/file-saver": "^2.0.7",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "tsx": "^4.23.15",
-    "typescript": "7.0.2"
+    "tsx": "^4.23.16",
+    "typescript": "7.1.2"
   },
   "scripts": {
     "astro": "astro",
