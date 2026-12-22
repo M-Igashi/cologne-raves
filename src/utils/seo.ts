@@ -42,6 +42,12 @@ export function eventTimes(party: Pick<Party, "date" | "startTime">) {
   };
 }
 
+// Attributes that make Forecast.astro show the weather for the given hours inside the element.
+export function forecastAttrs(date: string, startTime: string | undefined, hours: number) {
+  const { start } = eventTimes({ date, startTime });
+  return { "data-forecast-start": start, "data-forecast-hours": hours };
+}
+
 export function eventJsonLd(party: Party) {
   const { start, end } = eventTimes(party);
   const artists = party.artists ?? [];

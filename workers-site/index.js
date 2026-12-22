@@ -6,6 +6,7 @@ import {
   extractFromUrl,
   isRealDate,
 } from "./extract.js";
+import { fetchForecast } from "./weather.js";
 
 const SITE_ORIGIN = "https://cologne.ravers.workers.dev";
 const TURNSTILE_VERIFY_URL = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
@@ -29,6 +30,8 @@ const API_HEADERS = {
   "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
   "Access-Control-Allow-Headers": "Content-Type",
   "Content-Type": "application/json",
+  // Workers Cache is on (wrangler.jsonc); only /api/weather opts in.
+  "Cache-Control": "no-store",
 };
 
 export default {
@@ -43,6 +46,10 @@ export default {
       return handleExtractEvent(request, env);
     }
 
+    if (url.pathname === "/api/weather") {
+      return handleWeather(request, url, env);
+    }
+
     // Only /api/* reaches the Worker (assets.run_worker_first); serve the 404 page for the rest.
     return env.ASSETS.fetch(request);
   },
@@ -52,8 +59,8 @@ export default {
   },
 };
 
-function json(body, status = 200) {
-  return new Response(JSON.stringify(body), { status, headers: API_HEADERS });
+function json(body, status = 200, headers = {}) {
+  return new Response(JSON.stringify(body), { status, headers: { ...API_HEADERS, ...headers } });
 }
 
 function logError(message, details = {}) {
@@ -379,6 +386,25 @@ async function handleExtractEvent(request, env) {
     }
     logError("Error extracting event", { error: String(error) });
     return json({ error: "Auto-fill failed. Please fill in the details manually." }, 500);
+  }
+}
+
+async function handleWeather(request, url, env) {
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return new Response("Method not allowed", { status: 405 });
+  }
+  // The query string is part of the cache key, so allowing one would let anyone
+  // bypass the cache and use up the WeatherKit quota.
+  if (url.search) {
+    return json({ error: "This endpoint takes no parameters" }, 400);
+  }
+
+  try {
+    const hours = await fetchForecast(env);
+    return json({ hours }, 200, { "Cache-Control": "public, max-age=3600" });
+  } catch (error) {
+    logError("Weather forecast failed", { error: String(error) });
+    return json({ error: "Forecast unavailable" }, 503, { "Cache-Control": "public, max-age=60" });
   }
 }
 

@@ -1,5 +1,6 @@
 ---
-import { eventTimes, formatDate, searchKey } from '../utils/seo';
+import { isOutdoor } from '../lib/isOutdoor';
+import { eventTimes, forecastAttrs, formatDate, searchKey } from '../utils/seo';
 
 const {
   id,
@@ -30,7 +31,7 @@ const search = searchKey([title, venue, ...artists].join(' '));
     <span class="live">Tonight</span>
   </div>
 
-  <div class="event-body">
+  <div class="event-body" {...(isOutdoor({ title, venue }) && forecastAttrs(date, startTime, 6))}>
     <h3 class="event-title">
       {url
         ? <a href={url} class="event-link" target="_blank" rel="noopener noreferrer">{title}</a>

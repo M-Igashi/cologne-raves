@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PartyCard from '../components/PartyCard.astro';
+import Forecast from '../components/Forecast.astro';
 import Ticker from '../components/Ticker.astro';
 import { getAllParties } from '../lib/getAllParties';
 import { SITE_URL, eventJsonLd, formatDate, getBerlinWeekRange, topVenues } from '../utils/seo';
@@ -79,6 +80,8 @@ const canonicalURL = `${SITE_URL}/parties/`;
 
     <p id="filter-empty" class="empty" hidden>No events match that search. <a href="/form/">Know one we are missing?</a></p>
   </div>
+
+  <Forecast />
 
   <script is:inline>
     (() => {

@@ -1,0 +1,120 @@
+---
+// Fills in the forecast from /api/weather on every element with forecastAttrs():
+// the night on the homepage's day headers, and the event itself on open airs.
+// Dates without a forecast, and failed requests, show nothing.
+---
+
+<svg hidden>
+  <defs>
+    <symbol id="wx-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" /><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" /></symbol>
+    <symbol id="wx-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" /></symbol>
+    <symbol id="wx-partly" viewBox="0 0 24 24"><path d="M8 2v2M2 9h2M3.8 4.8l1.4 1.4M12.2 4.8l-1.4 1.4M5 11.6A4 4 0 1 1 11.6 7.5" /><path d="M8.5 20a4 4 0 1 1 .6-7.9 5 5 0 0 1 9.5 1.4A3.3 3.3 0 0 1 18.2 20Z" /></symbol>
+    <symbol id="wx-cloud" viewBox="0 0 24 24"><path d="M7 18.5a4.5 4.5 0 1 1 .7-8.9 5.7 5.7 0 0 1 10.9 1.6A3.7 3.7 0 0 1 18 18.5Z" /></symbol>
+    <symbol id="wx-rain" viewBox="0 0 24 24"><path d="M7 15a4.5 4.5 0 1 1 .7-8.9 5.7 5.7 0 0 1 10.9 1.6A3.7 3.7 0 0 1 18 15ZM8.5 18l-1 3.5M13 18l-1 3.5M17.5 18l-1 3.5" /></symbol>
+    <symbol id="wx-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5" /></symbol>
+    <symbol id="wx-storm" viewBox="0 0 24 24"><path d="M7 15a4.5 4.5 0 1 1 .7-8.9 5.7 5.7 0 0 1 10.9 1.6A3.7 3.7 0 0 1 18 15M13 11l-3.5 5.5h5L11 22" /></symbol>
+    <symbol id="wx-wind" viewBox="0 0 24 24"><path d="M2 9h11.5a3 3 0 1 0-3-3M2 13h17a3 3 0 1 1-3 3M2 17h8.5a2.3 2.3 0 1 1-2.3 2.3" /></symbol>
+    <symbol id="wx-fog" viewBox="0 0 24 24"><path d="M4 7h16M2 12h14M19 12h3M5 17h15" /></symbol>
+  </defs>
+</svg>
+
+<template id="forecast">
+  <p class="forecast">
+    <svg class="forecast-icon" aria-hidden="true"><use></use></svg>
+    <span class="forecast-label"></span>
+    <b class="forecast-temp"></b>
+    <span class="forecast-condition"></span>
+    <span class="forecast-rain"></span>
+    <a
+      class="forecast-credit"
+      href="https://developer.apple.com/weatherkit/data-source-attribution/"
+      target="_blank"
+      rel="noopener noreferrer"
+      title="Weather data sources"
+    ><img src="/apple-weather.png" alt="Apple Weather" width="66" height="12" /></a>
+  </p>
+</template>
+
+<script>
+  interface Hour {
+    time: string;
+    condition: string;
+    temperature: number;
+    rain: number;
+    daylight?: boolean;
+  }
+
+  const HOUR = 3_600_000;
+  const FORECAST_RANGE = 10 * 24 * HOUR;
+
+  // First match wins, so "SunFlurries" is snow and "BlowingDust" is fog.
+  const ICONS: [RegExp, string][] = [
+    [/storm|hurricane/i, 'storm'],
+    [/snow|flurries|blizzard|sleet|wintry|hail/i, 'snow'],
+    [/rain|drizzle|showers/i, 'rain'],
+    [/fog|haze|smok|dust/i, 'fog'],
+    [/wind|breez/i, 'wind'],
+    [/partly/i, 'partly'],
+    [/clear|hot/i, 'sun'],
+  ];
+
+  const NIGHT_ICONS: Record<string, string> = { sun: 'moon', partly: 'cloud' };
+
+  function iconFor({ condition, daylight }: Hour) {
+    const icon = ICONS.find(([pattern]) => pattern.test(condition))?.[1] ?? 'cloud';
+    return (daylight === false && NIGHT_ICONS[icon]) || icon;
+  }
+
+  // "MostlyCloudy" -> "Mostly cloudy"
+  const labelFor = (condition: string) =>
+    condition.replace(/(?<=[a-z])[A-Z]/g, (letter) => ` ${letter.toLowerCase()}`);
+
+  function render(hours: Hour[], label = '') {
+    // Condition and rain chance both come from the wettest hour, so they always agree.
+    const wettest = hours.reduce((a, b) => (b.rain > a.rain ? b : a));
+    const temperatures = hours.map((hour) => Math.round(hour.temperature));
+    const [low, high] = [Math.min(...temperatures), Math.max(...temperatures)];
+    const rain = Math.round(wettest.rain * 100);
+    const icon = iconFor(wettest);
+
+    const template = document.getElementById('forecast') as HTMLTemplateElement;
+    const node = template.content.cloneNode(true) as DocumentFragment;
+    const text = (name: string, value: string) => {
+      node.querySelector(`.forecast-${name}`)!.textContent = value;
+    };
+    node.querySelector('use')!.setAttribute('href', `#wx-${icon}`);
+    text('label', label);
+    text('temp', low === high ? `${low}°C` : `${low} to ${high}°C`);
+    text('condition', labelFor(wettest.condition));
+    text('rain', `${rain}% ${icon === 'snow' ? 'snow' : 'rain'}`);
+    node.querySelector('.forecast')!.classList.toggle('is-wet', rain >= 50);
+    return node;
+  }
+
+  const now = Date.now();
+  const targets = [...document.querySelectorAll<HTMLElement>('[data-forecast-start]')]
+    .map((element) => {
+      const start = Date.parse(element.dataset.forecastStart!);
+      return { element, start, end: start + Number(element.dataset.forecastHours) * HOUR };
+    })
+    .filter(({ start, end }) => end > now && start < now + FORECAST_RANGE);
+
+  if (targets.length > 0) {
+    try {
+      const response = await fetch('/api/weather');
+      if (response.ok) {
+        const { hours }: { hours: Hour[] } = await response.json();
+        for (const { element, start, end } of targets) {
+          const during = hours.filter(({ time }) => {
+            const hour = Date.parse(time);
+            // An event starting at 14:30 begins within the 14:00 hour.
+            return hour > start - HOUR && hour < end;
+          });
+          if (during.length > 0) element.append(render(during, element.dataset.forecastLabel));
+        }
+      }
+    } catch {
+      // The forecast is an extra: without it the calendar still works.
+    }
+  }
+</script>

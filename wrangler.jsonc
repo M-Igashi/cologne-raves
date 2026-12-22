@@ -12,6 +12,11 @@
     "not_found_handling": "404-page"
   },
 
+  // Serves /api/weather for an hour without running the Worker; see Cache-Control in workers-site/index.js.
+  "cache": {
+    "enabled": true
+  },
+
   "build": {
     "command": "npm run build"
   },

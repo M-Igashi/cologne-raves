@@ -441,6 +441,61 @@
     font-size: 0.8rem;
     color: var(--color-mute);
   }
+  /* Forecast on day headers and open-air events, filled in by Forecast.astro */
+  .forecast {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.65rem;
+    width: fit-content;
+    margin-block: 0.75rem 0.35rem;
+    padding: 0.4rem 0.6rem;
+    border-left: 2px solid var(--color-acid);
+    background: var(--color-panel);
+    font-size: 0.75rem;
+  }
+  .forecast-icon {
+    width: 1.35rem;
+    height: 1.35rem;
+    fill: none;
+    stroke: var(--color-acid);
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .forecast-label:empty {
+    display: none;
+  }
+  .forecast-label,
+  .forecast-condition {
+    color: var(--color-mute);
+  }
+  .forecast.is-wet {
+    border-color: var(--color-hot);
+  }
+  .forecast.is-wet .forecast-icon {
+    stroke: var(--color-hot);
+  }
+  .forecast.is-wet .forecast-rain {
+    color: var(--color-hot);
+    font-weight: 700;
+  }
+  /* Below 1000px the day header is sticky, so its forecast stays a plain slim line. */
+  .group-head .forecast {
+    width: 100%;
+    margin-block: 0.15rem 0;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+  .forecast-credit {
+    position: relative;
+    z-index: 1;
+    opacity: 0.75;
+  }
+  .forecast-credit:hover {
+    opacity: 1;
+  }
   .event-meta {
     display: flex;
     flex-wrap: wrap;
@@ -479,6 +534,11 @@
     }
     .event:has(.event-link):hover :is(.event-time, .event-artists, .event-id, .event-date, .event-date b) {
       color: inherit;
+    }
+    /* The strip keeps its own dark panel, so it stays readable on the acid row. */
+    .event:has(.event-link):hover .forecast {
+      background: var(--color-bg);
+      color: var(--color-ink);
     }
     .event:has(.event-link):hover .event-arrow {
       transform: translate(3px, -3px);
@@ -680,6 +740,15 @@
   }
 
   @media (max-width: 599px) {
+    /* One line on phones: the icon stands in for the condition, still read by screen readers. */
+    .group-head .forecast-condition {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
     .site-nav {
       justify-content: space-between;
       width: calc(100% + 1.5rem);
@@ -735,6 +804,15 @@
       background: none;
       border-bottom: 0;
       border-top: 2px solid var(--color-ink);
+    }
+    .group-head .forecast {
+      margin-top: 0.4rem;
+      padding: 0.5rem 0.7rem;
+      border-left: 2px solid var(--color-acid);
+      background: var(--color-panel);
+    }
+    .group-head .forecast.is-wet {
+      border-color: var(--color-hot);
     }
     .group-head h2 span {
       display: block;

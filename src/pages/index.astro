@@ -2,9 +2,10 @@
 import { getISOWeek } from 'date-fns';
 import Base from '../layouts/Base.astro';
 import PartyCard from '../components/PartyCard.astro';
+import Forecast from '../components/Forecast.astro';
 import Ticker from '../components/Ticker.astro';
 import { getAllParties } from '../lib/getAllParties';
-import { SITE_URL, eventJsonLd, formatDate, getBerlinWeekRange, topVenues } from '../utils/seo';
+import { SITE_URL, eventJsonLd, forecastAttrs, formatDate, getBerlinWeekRange, topVenues } from '../utils/seo';
 
 const { start, end } = getBerlinWeekRange();
 const allParties = await getAllParties();
@@ -87,7 +88,7 @@ const jsonLd = [
 
     {days.map((day) => (
       <section class="group" data-day={day.date}>
-        <header class="group-head">
+        <header class="group-head" data-forecast-label="Night" {...forecastAttrs(day.date, '20:00', 10)}>
           <h2>
             {formatDate(day.date, { weekday: 'long' })}
             <span>{formatDate(day.date, { day: 'numeric', month: 'short' })}</span>
@@ -117,4 +118,6 @@ const jsonLd = [
       </dl>
     </section>
   </div>
+
+  <Forecast />
 </Base>
