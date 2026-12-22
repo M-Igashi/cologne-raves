@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Rave am Ring",
+    "venue": "Bollwerk Cologne",
+    "date": "2027-01-06",
+    "startTime": "23:00",
+    "artists": [],
+    "url": "https://ra.co/events/2612259"
+  },
+  {
+    "title": "Bubble Bounce 2-Year Anniversary",
+    "venue": "Helios37",
+    "date": "2027-01-22",
+    "startTime": "23:00",
+    "artists": [],
+    "url": "https://bubblebounce.ticket.io/W0pNHxPc"
+  },
+  {
+    "title": "Karneval – Der Schwarze Hase x Helios37",
+    "venue": "Helios37",
+    "date": "2027-02-04",
+    "startTime": "23:00",
+    "artists": [],
+    "url": "https://rausgegangen.de/en/events/helios-und-hase-karneval"
+  },
+  {
+    "title": "Desire – Carnival",
+    "venue": "Schrotty",
+    "date": "2027-02-06",
+    "startTime": "21:00",
+    "artists": [
+      "Biianco",
+      "Baugruppe90",
+      "Mika Heggemann",
+      "Redfocks",
+      "Robin Tasi",
+      "Südcorreia.aif",
+      "Trancy"
+    ],
+    "url": "https://rausgegangen.de/events/desire-w-mika-heggemann-trancy-baugruppe90-biianco-am-0/"
+  },
+  {
+    "title": "Neon Dreams Cologne x Trance Italy",
+    "venue": "Artheater",
+    "date": "2027-02-20",
+    "startTime": "23:00",
+    "artists": [
+      "DJ Hotmail",
+      "Doctor Mücke b2b Ninnidslvx",
+      "GIØ",
+      "Groovesick",
+      "Human Error b2b DVAID",
+      "LSG b2b Neuf",
+      "Nimmer",
+      "Nordcorreia.mp3 b2b Snoritz",
+      "Panacotta b2b Marred",
+      "Whitehill",
+      "Zinø b2b Føbia"
+    ],
+    "url": "https://neondreams.ticket.io"
+  }
+]
